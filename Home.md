@@ -22,6 +22,8 @@ partenaire
 
 ## Le Module
 ![Wheelchair](http://simwheels.org/img/chaise.png)
+
+
 Le plugin SimWheels permet de faire vivre les difficultés rencontrées par les personnes souffrant d’un handicap grâce à la réalité virtuelle. Il permet ainsi de pouvoir trouver des solutions d’aménagement qui améliorent leur mobilité.
 
 Notre module intègre de manière intuitive et entièrement automatique une chaise roulante modélisée dans l’environnement standardisé d’Unity 3D.
