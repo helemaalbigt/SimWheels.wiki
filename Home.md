@@ -30,6 +30,6 @@ L’application la plus répandue dans l’ingénierie de simulation virtuelle.
 
 L'application SimWheels et le Plug-in Unity sont en alpha.
 
-Le téléchargement de ceux-ci arriverons d'ici peu.
+Le téléchargement de ceux-ci arrivera d'ici peu.
 
 Le code reste à votre disposition mais considérer que celui-ci a été, pour le moment, produit lors d'un hackathon.
