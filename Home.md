@@ -28,10 +28,7 @@ L’application la plus répandue dans l’ingénierie de simulation virtuelle.
 
 # Download alpha
 
-The download of the SimWheels Application and Plug-in is coming soon. 
-You can already download the first version of it this git repertory.
+L'application SimWheels et le Plug-in Unity sont en alpha.
+Le téléchargement de ceux-ci arriverons d'ici peu.
 
-This is an alpha project done during a hackathon.
-Don't use this version commercially for now.
-
-This first version Work only with HTC VIVE
+Le code reste à votre disposition mais considérer que celui-ci a été, pour le moment, produit lors d'un hackathon.
