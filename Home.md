@@ -1,5 +1,6 @@
 
-# Vis mon handicap
+![SimWheels](http://simwheels.org/img/Simwheels.logo.svg)
+
 ## La réalité virtuelle au service de la qualité de vie
 
 Grâce à notre extension, prenez la place d’une personne à mobilité réduite (PMR) afin d’optimiser l’accessibilité de vos projets architecturaux et urbanistiques.
@@ -20,7 +21,7 @@ Ainsi que toute personne désirant améliorer l’accessibilité des personnes �
 partenaire
 
 ## Le Module
-
+![Wheelchair](http://simwheels.org/img/chaise.png)
 Le plugin SimWheels permet de faire vivre les difficultés rencontrées par les personnes souffrant d’un handicap grâce à la réalité virtuelle. Il permet ainsi de pouvoir trouver des solutions d’aménagement qui améliorent leur mobilité.
 
 Notre module intègre de manière intuitive et entièrement automatique une chaise roulante modélisée dans l’environnement standardisé d’Unity 3D.
